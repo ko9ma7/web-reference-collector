@@ -1,0 +1,13 @@
+{
+  "name": "Web Reference Collector",
+  "short_name": "Reference Collector",
+  "description": "웹페이지의 이미지, 주요 영역, HTML 정보를 수집하고 ZIP으로 정리하는 도구",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f7fb",
+  "theme_color": "#111827",
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
